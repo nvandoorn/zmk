@@ -1,0 +1,4 @@
+include:
+  - board: nice_nano@2.0.0/nrf52840/zmk
+    shield: atreus62
+    artifact-name: atreus62-nice_nano_v2
